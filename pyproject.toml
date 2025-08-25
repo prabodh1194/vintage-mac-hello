@@ -1,0 +1,11 @@
+[project]
+name = "vintage-mac-hello"
+version = "0.1.0"
+description = "A Hello World program with vintage Mac animation"
+authors = [{name = "User", email = "user@example.com"}]
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
